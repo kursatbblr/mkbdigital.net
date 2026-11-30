@@ -1,5 +1,7 @@
 {
   "redirects": [
+    { "source": "/emniyet-kariyer/", "destination": "https://emniyetkariyer.com/", "permanent": true },
+    { "source": "/emniyet-kariyer/:path*/", "destination": "https://emniyetkariyer.com/:path*", "permanent": true },
     { "source": "/emniyet-kariyer", "destination": "https://emniyetkariyer.com/", "permanent": true },
     { "source": "/emniyet-kariyer/:path*", "destination": "https://emniyetkariyer.com/:path*", "permanent": true }
   ],
